@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite this investigation with its Git revision and cite the original observations separately."
+title: "The missing iota"
+type: software
+authors:
+  - family-names: Marusenko
+    given-names: Yev
+repository-code: "https://github.com/yevmarusenko/missing-iota"
+version: "0.1.0"
+keywords:
+  - historical astronomy
+  - aurora
+  - Hipparcos
+  - Gemini

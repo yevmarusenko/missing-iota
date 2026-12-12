@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>The missing iota · A sky chart you can check</title>
+<style>
+*{box-sizing:border-box}
+:root{font:17px/1.5 system-ui,sans-serif;color:#132c40;background:#fffefa}
+body{margin:auto;max-width:990px;padding:30px 32px 45px}
+header{display:flex;justify-content:space-between;gap:12px;align-items:baseline;border-bottom:1px solid #9fadb6;padding-bottom:12px;color:#436074;font-size:13px;letter-spacing:.085em;font-weight:650;text-transform:uppercase}
+h1,h2{font:normal clamp(42px,6vw,68px)/1.02 Georgia,serif;margin:.46em 0 .26em;letter-spacing:-.028em}
+h2{font-size:32px}
+p{margin:.6em 0;max-width:73ch}
+.lead{font:normal clamp(20px,3.2vw,26px)/1.35 Georgia,serif}
+.controls,.switch{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.controls{justify-content:space-between;margin:24px 0 12px}
+button,select{font:600 15px system-ui,sans-serif;min-height:44px;background:#fffefa;color:#163247;border:1px solid #8196a4;cursor:pointer;border-radius:5px;padding:8px 14px}
+button[aria-pressed=true]{background:#17384e;color:#fff;border-color:#17384e}
+button:hover,select:hover{box-shadow:inset 0 0 0 1.2px #8094a1}
+:focus-visible{outline:3px solid #ba4d16;outline-offset:4px}
+label{font-size:15px;font-weight:600}
+#plot{display:block;width:100%;height:clamp(300px,39vw,360px);background:#112d42}
+.note{font-size:14px;color:#425c6e;margin:8px 0 16px}
+table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums}
+th,td{padding:11px 8px;border-bottom:1px solid #c2ced5}
+tr>*:first-child{text-align:left;padding-left:0}
+th{font-size:.88rem;color:#435b6c;font-weight:550}
+td{font-size:1.18rem}
+tr.picked td{font-weight:700}
+#outcome{font:normal 25px/1.28 Georgia,serif;min-height:2em;margin:16px 0}
+a{color:#075e7b;text-underline-offset:3px}
+details{border-top:1px solid #b0bec6;padding:14px 0}
+summary{cursor:pointer;font-weight:650}
+footer{font-size:14px;color:#425c6e;border-top:1px solid #b0bec6;padding-top:14px}
+@media(max-width:640px){body{padding:16px}header{font-size:11px}#plot{height:288px}.controls{margin:18px 0 10px;gap:10px}.switch{flex:1 1 100%}.switch button{flex:1}button,select{font-size:14px;padding:7px 10px}th{font-size:13px}th,td{padding:9px 4px}td{font-size:16px}#outcome{font-size:21px}label{font-size:13px}}
+@media(max-width:380px){body{padding:12px}header{letter-spacing:.01em}td{font-size:15px}button,select{padding:7px}}
+</style>
+</head>
+<body>
+<header><span>St Leonards · 4 February 1872</span><span>Gemini</span></header>
+<h1>The missing iota</h1>
+<p class="lead">A witness placed an aurora between three stars. Which first name fits the other two?</p>
+<p>Compare the <a href="https://www.nature.com/articles/005303c0">online text</a> with the <a href="https://dbc.wroc.pl/Content/3753/PDF/3885.pdf#page=7">printed letter on page 303</a>. Find the mark before 64 in the right column, signed J. E. H. P.</p>
+<div class="controls">
+  <div class="switch" role="group" aria-label="First star">
+    <button id="one" aria-pressed="true">1 · One</button>
+    <button id="iota" aria-pressed="false">ι · Iota</button>
+  </div>
+  <button id="zoom" aria-pressed="false">Magnify 64 &amp; 65</button>
+  <label for="year">Chart year <select id="year"></select></label>
+</div>
+<svg id="plot" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Positions of four named stars"></svg>
+<noscript><p>To switch readings, enable local JavaScript. The equivalent figures appear in the table.</p></noscript>
+<p class="note" id="caption">North up · East left · Selected stars only. The lines compare names, without depicting the aurora.</p>
+<p id="outcome" role="status" aria-live="polite"></p>
+<table aria-label="Angular distance in degrees">
+<thead><tr><th>First star</th><th>To 64 Gem</th><th>To 65 Gem</th></tr></thead>
+<tbody>
+<tr id="r1"><td>1 Gem · one</td><td>19.774°</td><td>19.844°</td></tr>
+<tr id="r60"><td>ι Gem · iota</td><td>0.857°</td><td>0.907°</td></tr>
+</tbody>
+</table>
+<h2>What the chart can tell us</h2>
+<p>The <a href="https://archive.org/details/catalogueofstars00britrich/page/n213/mode/2up">1845 catalog, entry 2442</a>, pairs ι with 60 Geminorum. The short printed stroke and the small group both favor iota. No manuscript has settled the matter.</p>
+<details><summary>Why move the chart year?</summary>
+<p>The observation stays in 1872. We do not know the reference year of the writer’s star chart. Between the dates shown, the separations change very little. The same quoted coordinates, 7h 20m and +28°, land in different places relative to the stars as the axes change.</p>
+<p id="report"></p></details>
+<details><summary>Could another star fit?</summary>
+<p>Yes. In the 1872 comparison, 59 and 69 Geminorum also lie within two degrees of both neighbors. Neither label looks much like the printed stroke. The exact point in the letter falls just south of the preferred trio. Rounding or the choice of a star chart could matter.</p></details>
+<details><summary>How high was the aurora?</summary>
+<p><a href="https://www.digitale-sammlungen.de/en/view/bsb11046045?page=130">J. Sirks named the witness</a> by initials and <a href="https://www.digitale-sammlungen.de/en/view/bsb11046045?page=132">repeated the direction in 1873</a>, omitting the star names. He treated the apparent meeting of the rays as a perspective effect. The direction alone cannot give the height.</p></details>
+<footer>Yev Marusenko · Star positions from ESA Hipparcos, van Leeuwen (2007) via <a href="https://heasarc.gsfc.nasa.gov/w3browse/all/hipnewcat.html">HEASARC</a>. <a href="https://github.com/yevmarusenko/missing-iota">Source data and verification</a></footer>
+<script id="sky-data" type="application/json">{"1800":{"1":[87.990433,23.260402],"60":[108.321736,28.181537],"64":[109.215196,28.516308],"65":[109.338236,28.31493]},"1825":{"1":[88.370215,23.264002],"60":[108.711409,28.136699],"64":[109.606182,28.469645],"65":[109.728585,28.268164]},"1850":{"1":[88.750056,23.266678],"60":[109.100825,28.090972],"64":[109.996895,28.422094],"65":[110.118664,28.220512]},"1860":{"1":[88.902008,23.26749],"60":[109.256518,28.072432],"64":[110.153102,28.402825],"65":[110.274618,28.201203]},"1870":{"1":[89.053969,23.268154],"60":[109.412169,28.053751],"64":[110.309266,28.383414],"65":[110.430528,28.181753]},"1872":{"1":[89.085836,23.268274],"60":[109.444803,28.049816],"64":[110.342007,28.379326],"65":[110.463216,28.177657]},"1875":{"1":[89.129952,23.268431],"60":[109.489979,28.044357],"64":[110.38733,28.373655],"65":[110.508466,28.171975]},"1900":{"1":[89.509898,23.26926],"60":[109.878866,27.996858],"64":[110.777483,28.324334],"65":[110.897988,28.122557]},"2000":{"1":[91.030066,23.263343],"60":[111.431649,27.798081],"64":[112.335175,28.118276],"65":[112.453174,27.916135]}}</script>
+<script>
+'use strict';
+const el=id=>document.getElementById(id), svg=el('plot'), ns=svg.namespaceURI;
+const data=JSON.parse(el('sky-data').textContent);
+const rad=Math.PI/180, deg=1/rad, cos=Math.cos, sin=Math.sin;
+function vector([a,d]) {return [cos(d*rad)*cos(a*rad),cos(d*rad)*sin(a*rad),sin(d*rad)]}
+function dot(a,b) {return a.reduce((n,x,i)=>n+x*b[i],0)}
+function distance(a,b) {return Math.acos(Math.min(1,Math.max(-1,dot(vector(a),vector(b)))))*deg}
+function node(name,props,content) {
+  const tag=document.createElementNS(ns,name);
+  for (const [k,v] of Object.entries(props)) tag.setAttribute(k,String(v));
+  if(content)tag.textContent=content;
+  svg.appendChild(tag);
+  return tag;
+}
+const mint='#83ead4',white='#fffefb',faint='#b4c8d6',night='#112d42';
+function label(x,y,text,color=white,size=16,anchor='start') {
+  node('text',{x,y,fill:color,'font-size':size,'font-weight':550,'text-anchor':anchor,stroke:night,'stroke-width':4,'paint-order':'stroke'},text)
+}
+function line([x1,y1],[x2,y2],stroke,dash='none',width=1.6) {
+  node('line',{x1,y1,x2,y2,stroke,'stroke-width':width,'stroke-dasharray':dash})
+}
+let choice='1',close=false;
+for (const y of Object.keys(data)) el('year').add(new Option(y,y));
+el('year').value='1872';
+function draw(){
+  const year=el('year').value,d=data[year],w=svg.clientWidth,h=svg.clientHeight,narrow=w<555;
+  const selected=choice==='60', size=narrow?15:19;
+  const mid=close?[(d[60][0]+d[65][0])/2,d[64][1]-.17]:[(d[60][0]+d[1][0])/2,(d[60][1]+d[1][1])/2];
+  const east=vector([mid[0]+90,0]),north=vector([mid[0],mid[1]+90]);
+  const scale=close?Math.min(.60*w,1.22*h):Math.min(.72*w/19,h/12.3);
+  function point(p){
+    const v=vector(p), angle=distance(mid,p)*rad,k=scale*deg*(angle===0?1:angle/sin(angle));
+    return [w*.5-k*dot(east,v),h*.5-k*dot(north,v)];
+  }
+  const star={};
+  for(const [name,pos] of Object.entries(d))star[name]=point(pos);
+  svg.replaceChildren();
+  svg.setAttribute('viewBox','0 0 '+w+' '+h);
+  const q=point([110,28]);
+  const first=selected?'ι Gem':'1 Gem';
+  let note='Only the four named stars are plotted. The lines compare readings.';
+  const labelSize=narrow?13:15;
+  label(16,close?25:h-17,close?'64 & 65 GEM · DETAIL':'GEMINI · '+year,faint,labelSize);
+  const tick=close?.25:4,L=scale*tick;
+  line([w-16-L,22],[w-16,22],faint);
+  for(const i of [w-16-L,w-16])line([i,17],[i,27],faint);
+  label(w-21-L,27,tick+'°',faint,labelSize,'end');
+  for (const key of ['64','65'])line(star[choice],star[key],mint,'5 5');
+  line(star[64],star[65],white);
+  if(close){
+    const [qx,qy]=q;
+    if(qx>14&&qx<w-14&&qy>40&&qy<h-32){
+      line([qx-8,qy],[qx+8,qy],faint);line([qx,qy-8],[qx,qy+8],faint);
+      note='The cross marks the coordinates reported in the letter.';
+    }else{note='The reported point falls outside this view.'}
+  }
+  for (const k of ['1','60','64','65']){
+    const [u,v]=star[k], pick=k===choice;
+    if(pick) node('circle',{cx:u,cy:v,r:12,fill:'none',stroke:mint,'stroke-width':2});
+    node('circle',{cx:u,cy:v,r:(k==='64'||k==='65')&&!close?3.2:5.3,fill:pick?mint:white,stroke:night,'stroke-width':1});
+  }
+  if(close){
+    for (const k of ['64','65']){
+      const [u,v]=star[k],a=k==='64'?-1:1;
+      line([u-6,v+5*a],[u-18,v+a*22],faint);
+      label(Math.max(6,u-25),v+a*36+5,k,white,size,'middle')
+    }
+    if(!selected)note+=' 1 Gem lies outside the chart to the right.';
+  }else{
+    const [u,v]=star[64];
+    line([u-4,v-7],[u-12,v-26],faint);
+    label(Math.max(10,u-21),v-34,'64 + 65',white,size);
+    const [f,g]=star[1];
+    line([f,g-16],[f,g-40],selected?faint:mint);
+    label(f+8,g-51,'1 Gem',selected?white:mint,size,'end');
+  }
+  const [i,j]=star[60];
+  line([i,j+16],[i,j+42],selected?mint:faint);
+  label(close?i+12:i-8,j+61,'ι Gem',selected?mint:white,size,close?'end':'start');
+  for(const k of ['1','60']){
+    const row=el('r'+k);
+    row.classList.toggle('picked',k===choice);
+    ['64','65'].forEach((other,n)=>{row.cells[n+1].textContent=distance(d[k],d[other]).toFixed(3)+'°'});
+  }
+  const far=Math.max(distance(d[choice],d[64]),distance(d[choice],d[65]));
+  const result=first+' puts the farthest pair '+far.toFixed(3)+'° apart. '+(selected?'All three fit within one degree.':'Compare that with just '+distance(d[64],d[65]).toFixed(3)+'° between 64 and 65.');
+  el('outcome').textContent=result;
+  el('report').textContent='On the '+year+' chart, iota is '+distance(d[60],[110,28]).toFixed(3)+'° from the reported point. The numeral gives '+distance(d[1],[110,28]).toFixed(3)+'°.';
+  svg.setAttribute('aria-label',year+' chart. '+result+(close?' The detail view excludes 1 Gem.':''));
+  el('one').setAttribute('aria-pressed',String(!selected));
+  el('iota').setAttribute('aria-pressed',String(selected));
+  el('zoom').setAttribute('aria-pressed',String(close));
+  el('zoom').textContent=close?'Full field':'Magnify 64 & 65';
+  el('caption').textContent='North up · East left · '+note;
+}
+el('one').onclick=()=>{choice='1';draw()};
+el('iota').onclick=()=>{choice='60';draw()};
+el('zoom').onclick=()=>{close=!close;draw()};
+el('year').onchange=draw;
+window.addEventListener('resize',draw);
+draw();
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+group,site_a,longitude_a_arcmin_e,ra_a_deg,dec_a_deg,site_b,longitude_b_arcmin_e,ra_b_deg,dec_b_deg
+1,Danzig,1121,61,19,Münster,458,50,27
+2,Arensburg,1359,70.5,38,Aachen,365,54.5,23.75
+3,Deventer,369,61,24.75,Rom,750,67,16.25
+4,Deventer,369,69.5,28.75,Montpellier,232,64,16
+6,Dublin,-380,59,30.25,Deventer,369,75,30.5
+7,Peckeloh,510,91,26,Breslau,1023,96,18
+8,Deventer,369,90,30,Loewen,282,94,22.5
+9,Deventer,369,91,29.5,Albert,150,94,22.5
+10,Arensburg,1359,116,37,Deventer,369,100.5,25
+11,Groningen,394,111.75,30,Amsterdam,293,109,28
+12,St. Leonards,33,110,28,Loewen,282,117.5,25.5
+13,Groningen,394,120,32,Noyon,180,114,22

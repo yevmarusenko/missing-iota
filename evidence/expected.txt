@@ -1,0 +1,10 @@
+Star pair         1850 table     1872 Hipparcos   (degrees)
+60 to 64               0.856            0.857
+60 to 65               0.907            0.907
+ 1 to 64              19.773           19.774
+ 1 to 65              19.845           19.844
+ 1 to 60              18.938           18.938
+64 to 65               0.229            0.228
+PASS  Geometry checked at nine reference dates.
+Within two degrees of both stars in the HYG sample: 60, 59, 69.
+Inspect the type and the Sirks tables by eye. The origin of the Silverman row is unresolved.

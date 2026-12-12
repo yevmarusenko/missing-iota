@@ -1,0 +1,72 @@
+{
+  "OpenAlex citing W4205505224": {
+    "count": 0,
+    "results": []
+  },
+  "gem-s2": {
+    "paperId": "6f4a4117a6c6c621884cb5e680c93a3885af78c2",
+    "externalIds": {
+      "DOI": "10.1038/005303c0",
+      "CorpusId": 4048096
+    },
+    "title": "The Aurora of February 4",
+    "citationCount": 0
+  },
+  "gem-sirks-s2": {
+    "paperId": "6a9fe203ef372440f9bd74b7645885162ed0f7ba",
+    "externalIds": {
+      "MAG": "2046685193",
+      "DOI": "10.1002/ANDP.18732250510",
+      "CorpusId": 121081073
+    },
+    "title": "Ueber die Krone des Nordlichtes",
+    "referenceCount": 0,
+    "references": []
+  },
+  "gem-cross": {
+    "reference-count": 0,
+    "DOI": "10.1038/005303c0",
+    "page": "303-303",
+    "is-referenced-by-count": 0,
+    "title": [
+      "The Aurora of February 4"
+    ],
+    "author": [
+      {
+        "given": "J. E. H.",
+        "family": "P.",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ]
+  },
+  "gem-sirks-cross": {
+    "reference-count": 0,
+    "DOI": "10.1002/andp.18732250510",
+    "page": "112-119",
+    "is-referenced-by-count": 0,
+    "title": [
+      "Ueber die Krone des Nordlichtes"
+    ],
+    "author": [
+      {
+        "given": "J.",
+        "family": "Sirks",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "role": "author",
+            "vocabulary": "crossref"
+          }
+        ]
+      }
+    ]
+  }
+}

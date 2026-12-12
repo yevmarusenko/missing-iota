@@ -1,0 +1,58 @@
+{
+  "case": "10.1038/005303c0",
+  "geometry": "pass",
+  "epochs_checked": 9,
+  "distances": [
+    {
+      "a": 60,
+      "b": 64,
+      "british_1850_deg": 0.855521,
+      "hipparcos_1872_deg": 0.856516
+    },
+    {
+      "a": 60,
+      "b": 65,
+      "british_1850_deg": 0.906928,
+      "hipparcos_1872_deg": 0.907303
+    },
+    {
+      "a": 1,
+      "b": 64,
+      "british_1850_deg": 19.772977,
+      "hipparcos_1872_deg": 19.773555
+    },
+    {
+      "a": 1,
+      "b": 65,
+      "british_1850_deg": 19.844641,
+      "hipparcos_1872_deg": 19.844494
+    },
+    {
+      "a": 1,
+      "b": 60,
+      "british_1850_deg": 18.938082,
+      "hipparcos_1872_deg": 18.937557
+    },
+    {
+      "a": 64,
+      "b": 65,
+      "british_1850_deg": 0.228921,
+      "hipparcos_1872_deg": 0.228177
+    }
+  ],
+  "to_reported_direction_1872_deg": {
+    "1": 19.412294,
+    "60": 0.492621,
+    "64": 0.484514,
+    "65": 0.445604
+  },
+  "hyg_within_two_degrees": [
+    "60",
+    "59",
+    "69"
+  ],
+  "glyph": "requires visual inspection",
+  "sirks_attribution": "requires visual inspection",
+  "silverman_source": "unresolved",
+  "height": "undetermined"
+}

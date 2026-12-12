@@ -1,0 +1,61 @@
+{
+  "checked": "2026-12-12",
+  "letter": {
+    "doi": "10.1038/005303c0",
+    "url": "https://www.nature.com/articles/005303c0",
+    "text_as_seen": "1, 64 and 65 Geminorum",
+    "scan": "https://dbc.wroc.pl/Content/3753/PDF/3885.pdf#page=7",
+    "scan_sha256": "ad6288c07ef139bf345ac28750cd248ec32ca565dfecc6a010492c127b16e343",
+    "publisher_pdf": "https://www.nature.com/articles/005303c0.pdf",
+    "publisher_pdf_sha256": "7be8f984a9d8ab450a3f712ac2b6f20a8785dc19df643a458eb847a6231c6536",
+    "locator": "Nature 5 (15 February 1872), p. 303, right column, J. E. H. P. Compare the mark preceding 64 with the digit in the time and the date."
+  },
+  "british": {
+    "url": "https://archive.org/details/catalogueofstars00britrich/page/n213/mode/2up",
+    "control": "https://archive.org/details/catalogueofstars00britrich/page/n191/mode/2up",
+    "locator": "British Association, London 1845. Pages 110–111, entries 2442, 2467, 2469. Pages 88–89, entry 1938."
+  },
+  "hipparcos": {
+    "table": "https://heasarc.gsfc.nasa.gov/FTP/heasarc/dbase/dump/heasarc_hipnewcat.tdat.gz",
+    "sha256": "fe436ea0462fab4095097e8643a85c20dee4e5272420364fee5d92a3b6b7c45f",
+    "source": "ESA Hipparcos, van Leeuwen 2007",
+    "url": "https://heasarc.gsfc.nasa.gov/w3browse/all/hipnewcat.html",
+    "ids": {
+      "1": 28734,
+      "60": 36046,
+      "64": 36393,
+      "65": 36429
+    }
+  },
+  "hyg": {
+    "table": "https://raw.githubusercontent.com/astronexus/HYG-Database/main/hyg/CURRENT/hygdata_v41.csv",
+    "sha256": "d9f69fd86bbf90a4e4d52b4c5c53eacfa6dfc0bfdef85bfd94f095e0bebe4ebd",
+    "source": "David Nash, HYG v4.1. Gemini subset and derived comparison under CC BY-SA 4.0.",
+    "url": "https://github.com/astronexus/HYG-Database/blob/main/hyg/README.md"
+  },
+  "sirks": {
+    "doi": "10.1002/andp.18732250510",
+    "p113": "https://www.digitale-sammlungen.de/en/view/bsb11046045?page=129",
+    "p114": "https://www.digitale-sammlungen.de/en/view/bsb11046045?page=130",
+    "p115": "https://www.digitale-sammlungen.de/en/view/bsb11046045?page=131",
+    "p116": "https://www.digitale-sammlungen.de/en/view/bsb11046045?page=132",
+    "p117": "https://www.digitale-sammlungen.de/en/view/bsb11046045?page=133",
+    "p119": "https://www.digitale-sammlungen.de/en/view/bsb11046045?page=135",
+    "locator": "Page 114 St. Leonards. Page 116 pair 12, right ascension and declination. Read pp. 117 and 119 for interpretation."
+  },
+  "silverman": {
+    "table": "https://spdf.gsfc.nasa.gov/pub/event_lists/other-event-lists/aaa_historical_aurora/misc/temp04.txt",
+    "sha256": "be102b734be2a4bf97ea94797d624fd575a8597747e27e038db07c1f1f6fafb7",
+    "source": "Sam Silverman, preliminary files at NASA SPDF",
+    "url": "https://spdf.gsfc.nasa.gov/pub/event_lists/other-event-lists/aaa_historical_aurora/auroral_ge_misc.html",
+    "line": 4525,
+    "record": 2263,
+    "locator": "ST. LEONARDS. Columns 18–37 are a fixed-width place field. No source attribution appears in the row."
+  },
+  "openalex": {
+    "letter": "https://api.openalex.org/works/W4205505224?select=id,doi,title,cited_by_count",
+    "sirks": "https://api.openalex.org/works/W2046685193?select=id,doi,title,referenced_works,referenced_works_count",
+    "letter_cited_by_count_observed": 0,
+    "sirks_referenced_works_count_observed": 0
+  }
+}
